@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="file" path="."/>
+    <exclude domain="file" path=".pbkdf2"/>
+    <exclude domain="file" path=".spiderkey"/>
+    <exclude domain="file" path=".DS_Store"/>
+    <exclude domain="sharedpref" path=".xml"/>
+</full-backup-content>
